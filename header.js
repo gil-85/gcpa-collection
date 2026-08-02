@@ -26,8 +26,8 @@ for (const child of navChild1.children) {
 
 
    child.addEventListener(`mouseover`, e=> {
-     child.querySelector(`.d-dropdown`).style.height= `40em`;
-     child.querySelector(`.d-dropdown`).style.width= `32dvw`;
+     child.querySelector(`.d-dropdown`).style.height= `30em`;
+     child.querySelector(`.d-dropdown`).style.width= `90dvw`;
      child.querySelector(`.d-dropdown`).style.padding= `1em`;
    });
 
@@ -38,20 +38,52 @@ for (const child of navChild1.children) {
    });
 }
 
- document.querySelector(`#link-platforms> div`).innerHTML= `
- <div><img src="ressources/consoles_icons/3do.png" alt="console img"><a href="#">3DO</a></div>
- <div><img src="ressources/consoles_icons/32x.png" alt="console img"><a href="#">32X</a></div>
- <div><img src="ressources/consoles_icons/arcade.png" alt="console img"><a href="#">ARCADE</a></div>
- <div><img src="ressources/consoles_icons/atomiswave.png" alt="console img"><a href="#">ATOMISWAVE</a></div>
- <div><img src="ressources/consoles_icons/dos.png" alt="console img"><a href="#">DOS</a></div>
- <div><img src="ressources/consoles_icons/dreamcast.png" alt="console img"><a href="#">DREAMCAST</a></div>
- <div><img src="ressources/consoles_icons/game-gear.png" alt="console img"><a href="#">GAME GEAR</a></div>
- <div><img src="ressources/consoles_icons/gb.png" alt="console img"><a href="#">GAME BOY</a></div>
- <div><img src="ressources/consoles_icons/gba.png" alt="console img"><a href="#">GAME BOY ADVANCE</a></div>
+const platformsPNG= [
+`3do`, `32x`, `arcade`, `atomiswave`,`dos`, `dreamcast`, `game-gear`, `gb`, `gba`, `gbc`, `master-system`, `mega-cd`, `megadrive`, `n64`, `nds`, `neo-geo`,
+ `nes`, `ngc`, `pc`, `ps2`,`ps3`, `psp`, `psx`, `saturn`,`snes`, `wii`, `win3x`, `xbox`
+];
+
+
+for (let i= 0; i< platformsPNG.length; i ++){
+  document.querySelector(`#link-platforms> div`).innerHTML+=`
+  <div><img src="ressources/consoles_icons/${platformsPNG[i]}.png" alt="console img"><a href="#">${platformsPNG[i].toUpperCase()}</a></div>
+  `; 
+}
+
+//  document.querySelector(`#link-platforms> div`).innerHTML= `
+//  <div><img src="ressources/consoles_icons/3do.png" alt="console img"><a href="#">3DO</a></div>
+//  <div><img src="ressources/consoles_icons/32x.png" alt="console img"><a href="#">32X</a></div>
+//  <div><img src="ressources/consoles_icons/arcade.png" alt="console img"><a href="#">ARCADE</a></div>
+//  <div><img src="ressources/consoles_icons/atomiswave.png" alt="console img"><a href="#">ATOMISWAVE</a></div>
+//  <div><img src="ressources/consoles_icons/dos.png" alt="console img"><a href="#">DOS</a></div>
+//  <div><img src="ressources/consoles_icons/dreamcast.png" alt="console img"><a href="#">DREAMCAST</a></div>
+//  <div><img src="ressources/consoles_icons/game-gear.png" alt="console img"><a href="#">GAME GEAR</a></div>
+//  <div><img src="ressources/consoles_icons/gb.png" alt="console img"><a href="#">GAME BOY</a></div>
+//  <div><img src="ressources/consoles_icons/gba.png" alt="console img"><a href="#">GAME BOY ADVANCE</a></div>
+//  <div><img src="ressources/consoles_icons/gbc.png" alt="console img"><a href="#">GAME BOY COLOR</a></div>
+//  <div><img src="ressources/consoles_icons/master-system.png" alt="console img"><a href="#">MASTER SYSTEM</a></div>
+//  <div><img src="ressources/consoles_icons/mega-cd.png" alt="console img"><a href="#">MEGA CD</a></div>
+//  <div><img src="ressources/consoles_icons/megadrive.png" alt="console img"><a href="#">MEGADRIVE</a></div>
+//  <div><img src="ressources/consoles_icons/n64.png" alt="console img"><a href="#">N64</a></div>
+//  <div><img src="ressources/consoles_icons/nds.png" alt="console img"><a href="#">NDS</a></div>
+//  <div><img src="ressources/consoles_icons/neo-geo.png" alt="console img"><a href="#">NEO GEO</a></div>
+//  <div><img src="ressources/consoles_icons/nes.png" alt="console img"><a href="#">NES</a></div>
+//  <div><img src="ressources/consoles_icons/ngc.png" alt="console img"><a href="#">NGC</a></div>
+//  <div><img src="ressources/consoles_icons/pc.png" alt="console img"><a href="#">PC</a></div>
+//  <div><img src="ressources/consoles_icons/ps2.png" alt="console img"><a href="#">PS2</a></div>
+//  <div><img src="ressources/consoles_icons/ps2.png" alt="console img"><a href="#">PS2</a></div>
+//  <div><img src="ressources/consoles_icons/ps3.png" alt="console img"><a href="#">PS3</a></div>
+//  <div><img src="ressources/consoles_icons/psp.png" alt="console img"><a href="#">PSP</a></div>
+//  <div><img src="ressources/consoles_icons/psx.png" alt="console img"><a href="#">PSX</a></div>
+//  <div><img src="ressources/consoles_icons/saturn.png" alt="console img"><a href="#">SATURN</a></div>
+//  <div><img src="ressources/consoles_icons/snes.png" alt="console img"><a href="#">SNES</a></div>
+//  <div><img src="ressources/consoles_icons/wii.png" alt="console img"><a href="#">WII</a></div>
+//  <div><img src="ressources/consoles_icons/win3x.png" alt="console img"><a href="#">WIN 3X</a></div>
+//  <div><img src="ressources/consoles_icons/xbox.png" alt="console img"><a href="#">XBOX</a></div>
  
  
  
- `;
+//  `;
 
 
 

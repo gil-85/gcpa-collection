@@ -43,7 +43,7 @@ nav{
    justify-content: center; 
    align-items: center;
 
-   border: solid #f00 .1em;
+   border: solid #f000 .4em;
 }
 
 #nav-child-1{
@@ -56,15 +56,15 @@ nav{
    justify-content: start; 
    align-items: center;
 
-   background-color: #0f04;
-   border: solid #0f0 .1em;
+   background-color: #0f00;
+   border: solid #0f00 .1em;
 }
 
 #nav-child-1> div{
    width: 32dvw;
    text-align: center;
 
-   border: solid #0ff .1em;  
+   border: solid #fff .1em;  
 }
 
 #nav-child-1>:hover{
@@ -74,8 +74,8 @@ nav{
 
 #nav-child-2{
    margin: auto;
-   background-color: #0f04;
-   border: solid #ff0 .1em;
+   background-color: #0f00;
+   border: solid #ff00 .1em;
 }
 
 .d-dropdown{
@@ -97,6 +97,7 @@ nav{
    flex-direction: column;
    justify-content: start;
    align-items: start;
+   text-wrap: wrap;
    gap: .8em;
  
 }
