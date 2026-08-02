@@ -35,30 +35,51 @@ h1{
 }
 
 nav{
+    height: 2em;
+   width: 90dvw;
+  
+
+   display: flex;
+   justify-content: center; 
+   align-items: center;
+
+   border: solid #f00 .1em;
+}
+
+#nav-child-1{
    height: 2em;
    width: 50dvw;
-   margin-right: 45dvw;
-
+   /* margin-right: 45dvw;
+   margin-right: 30dvw; */
+   
    display: flex;
    justify-content: start; 
    align-items: center;
 
-   border: solid #fff .1em;
+   background-color: #0f04;
+   border: solid #0f0 .1em;
 }
 
-nav> div{
+#nav-child-1> div{
    width: 32dvw;
    text-align: center;
-  border: solid #0ff .1em;  
+
+   border: solid #0ff .1em;  
 }
 
-nav> div:hover{
-   position: relative;
+#nav-child-1>:hover{
+   /* position: relative; */
    color: #f00;
 }
 
-.d-dropdown{
+#nav-child-2{
+   margin: auto;
+   background-color: #0f04;
+   border: solid #ff0 .1em;
+}
 
+.d-dropdown{
+   
    position: absolute;
    /* left: -3em; */
    width: 0dvw;
@@ -66,9 +87,9 @@ nav> div:hover{
    padding: 0em;
    /* color: #fff; */
    background-color: #333;
-
+   
    overflow: hidden;
-
+   
    border: solid #fff .1em;  
    transition: all .2s;
 

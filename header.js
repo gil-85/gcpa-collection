@@ -6,14 +6,20 @@ header.innerHTML= `
 header.appendChild(nav);
 
 
-
 nav.innerHTML=`
-<div id="link-consoles">Consoles</div>
-<div>Figurines</div>
-<div>Diver</div>
+<div id="nav-child-1">
+  <div id="link-platforms">Platforms</div>
+  <div>Figurines</div>
+  <div>Diver</div>
+</div>
+<div id="nav-child-2">
+  <input type="text" placeholder="🔎" name="search">
+</div>
 `;
 
-for (const child of nav.children) {
+const navChild1= document.querySelector(`#nav-child-1`);
+
+for (const child of navChild1.children) {
    const dDropdown = document.createElement("div");
    dDropdown.classList.add("d-dropdown");
    child.appendChild(dDropdown);
@@ -21,7 +27,7 @@ for (const child of nav.children) {
 
    child.addEventListener(`mouseover`, e=> {
      child.querySelector(`.d-dropdown`).style.height= `40em`;
-     child.querySelector(`.d-dropdown`).style.width= `45dvw`;
+     child.querySelector(`.d-dropdown`).style.width= `32dvw`;
      child.querySelector(`.d-dropdown`).style.padding= `1em`;
    });
 
@@ -32,7 +38,7 @@ for (const child of nav.children) {
    });
 }
 
- document.querySelector(`#link-consoles> div`).innerHTML= `
+ document.querySelector(`#link-platforms> div`).innerHTML= `
  <div><img src="ressources/consoles_icons/3do.png" alt="console img"><a href="#">3DO</a></div>
  <div><img src="ressources/consoles_icons/32x.png" alt="console img"><a href="#">32X</a></div>
  <div><img src="ressources/consoles_icons/arcade.png" alt="console img"><a href="#">ARCADE</a></div>
