@@ -13,23 +13,20 @@ body{
    background-color: #000;
 }
 
+
 header{
    display: flex;
    flex-direction: column;
    justify-content: center;
    align-items: center;
  
-   width: 98dvw;
-
-
-
-
-  
+   width: 98dvw;  
    border: solid #fff .1em;
 }
 
 h1{
-   letter-spacing: 1em;
+   text-align: center;
+   letter-spacing: .2em;
    color: #f00;
    border-bottom: solid #f006 .1em;
 }
@@ -84,6 +81,7 @@ nav{
    /* left: -3em; */
    width: 0dvw;
    height: 0;
+   max-height: 30em;
    padding: 0em;
    /* color: #fff; */
    background-color: #333;
@@ -92,21 +90,46 @@ nav{
    
    border: solid #fff .1em;  
    transition: all .2s;
+}
 
+#link-platforms> div{  
    display: flex;
    flex-direction: column;
    justify-content: start;
    align-items: start;
-   text-wrap: wrap;
+   flex-wrap: wrap;
    gap: .8em;
- 
 }
 
-.d-dropdown>div>img{
+#link-platforms>div>div>img{
    transform: scale(1.5);
    margin-right: .6em;
 }
-.d-dropdown>div>a{
+#link-platforms>div>div>a{
    color: #fff;
    text-decoration: none;
 }
+
+#link-figurines>div>div> img, #link-diver>div>div> img{
+  max-width: 100%;
+  max-height: 100%;
+  height: auto; /* Ensures aspect ratio is maintained */
+  display: block;
+}
+
+#content-body{
+   width: 90dvw;
+   height: 80dvh;
+   margin: 1em auto;
+   background-image: url(ressources/theme_00.jpeg);
+   border: .4em solid #f004;
+
+
+  background-size: cover; /* or 'contain' */
+  background-position: center; /* Centers the image */
+  background-repeat: no-repeat; /* Prevents tiling */
+
+
+}
+
+

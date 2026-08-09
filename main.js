@@ -4,7 +4,8 @@ const currentURL = window.location.href;
 const body= document.querySelector(`body`);
 const content= document.querySelector(`#content`);
 const header = document.createElement(`header`);
-const nav = document.createElement('nav');
+const nav = document.createElement(`nav`);
+const contentBody= document.createElement(`div`);
 
 
 const footer = document.createElement('footer');
@@ -13,6 +14,7 @@ const footer = document.createElement('footer');
 
 
 content.appendChild(header);
+content.appendChild(contentBody);
 content.appendChild(footer);
 
 
@@ -33,6 +35,19 @@ function loadScripts(src) {
   document.head.prepend(script);
 }
 
-loadScripts(`index.js`);
-loadScripts(`header.js`);
-loadScripts(`footer.js`);
+console.log(window.location.href);
+
+if(window.location.href.includes(`index`)){
+  loadScripts(`index.js`);
+  loadScripts(`header.js`);
+  loadScripts(`contentBody.js`);
+  loadScripts(`footer.js`);
+}
+
+if(window.location.href.includes(`list`)){
+  loadScripts(`../header.js`);
+  loadScripts(`../contentBody.js`);
+  loadScripts(`../footer.js`);
+  loadScripts(`list.js`);
+
+}

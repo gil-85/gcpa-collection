@@ -1,6 +1,6 @@
 header.innerHTML= `
 <header>
-   <h1>C P A</h1>
+   <h1>GROS CPA COLLECT 💩</h1>
 </header>`;
 
 header.appendChild(nav);
@@ -9,8 +9,8 @@ header.appendChild(nav);
 nav.innerHTML=`
 <div id="nav-child-1">
   <div id="link-platforms">Platforms</div>
-  <div>Figurines</div>
-  <div>Diver</div>
+  <div id="link-figurines">Figurines</div>
+  <div id="link-diver">Diver</div>
 </div>
 <div id="nav-child-2">
   <input type="text" placeholder="🔎" name="search">
@@ -26,29 +26,46 @@ for (const child of navChild1.children) {
 
 
    child.addEventListener(`mouseover`, e=> {
-     child.querySelector(`.d-dropdown`).style.height= `30em`;
-     child.querySelector(`.d-dropdown`).style.width= `90dvw`;
+     child.querySelector(`.d-dropdown`).style.height= `auto`;
+     child.querySelector(`.d-dropdown`).style.width= `20em`;
      child.querySelector(`.d-dropdown`).style.padding= `1em`;
    });
 
    child.addEventListener(`mouseleave`, e=> {
      child.querySelector(`.d-dropdown`).style.height= `0`;
-     child.querySelector(`.d-dropdown`).style.width= `0dvw`;
+     child.querySelector(`.d-dropdown`).style.width= `0`;
      child.querySelector(`.d-dropdown`).style.padding= `0`;
    });
 }
 
 const platformsPNG= [
 `3do`, `32x`, `arcade`, `atomiswave`,`dos`, `dreamcast`, `game-gear`, `gb`, `gba`, `gbc`, `master-system`, `mega-cd`, `megadrive`, `n64`, `nds`, `neo-geo`,
- `nes`, `ngc`, `pc`, `ps2`,`ps3`, `psp`, `psx`, `saturn`,`snes`, `wii`, `win3x`, `xbox`
+ `nes`, `ngc`, `pc`, `ps2`,`ps3`,`ps4`,`ps5`, `psp`, `psx`, `saturn`,`snes`, `wii`, `win3x`, `xbox`
 ];
 
+const pathStart= window.location.href.includes(`index`) ? ``: `../`
 
 for (let i= 0; i< platformsPNG.length; i ++){
   document.querySelector(`#link-platforms> div`).innerHTML+=`
-  <div><img src="ressources/consoles_icons/${platformsPNG[i]}.png" alt="console img"><a href="#">${platformsPNG[i].toUpperCase()}</a></div>
+  <div><img src="${pathStart}ressources/consoles_icons/${platformsPNG[i]}.png" alt="console img"><a href="${pathStart}LIST/list.html?search=${platformsPNG[i]}&search-type=platform">${platformsPNG[i].toUpperCase()}</a></div>
   `; 
 }
+
+
+ document.querySelector(`#link-figurines> div`).innerHTML=
+ `<div>
+  <img src="${pathStart}ressources/stellar-blade-figurine-eve.jpg">
+  <img src="${pathStart}ressources/mr-slave.gif">
+ </div>
+ `;
+
+  document.querySelector(`#link-diver> div`).innerHTML=
+ `<div>
+  
+ </div>
+ `;
+
+
 
 //  document.querySelector(`#link-platforms> div`).innerHTML= `
 //  <div><img src="ressources/consoles_icons/3do.png" alt="console img"><a href="#">3DO</a></div>
