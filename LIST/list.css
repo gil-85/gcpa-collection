@@ -1,0 +1,58 @@
+#d-list{
+   width:80%;
+   height: auto;
+   padding-top: 1em;
+   background-color: #f000;
+
+   /* display: flex;
+   flex-direction: column;
+   justify-content: start;
+   align-items: center;
+   gap: .8em; */
+
+   overflow-y: auto; 
+
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+   gap: 3rem;
+
+   justify-content: center;
+   
+
+}
+
+.item{
+   width: 4em;
+   aspect-ratio: 1/1;
+   background-color: #0008;
+
+   flex-shrink: 0;
+    justify-self: center;
+
+   font-size: 4rem;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+
+/*
+
+#d-list {
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 200px);
+    gap: 1rem;
+    justify-content: center;
+}
+
+.item {
+    width: 4em;
+    height: 3em;
+    justify-self: center;
+}
+
+*/
+
+
+    

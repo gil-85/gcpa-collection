@@ -109,6 +109,9 @@ nav{
    color: #fff;
    text-decoration: none;
 }
+#link-platforms>div>div>a:hover{
+   color: #f00;
+}
 
 #link-figurines>div>div> img, #link-diver>div>div> img{
   max-width: 100%;
@@ -121,6 +124,7 @@ nav{
    width: 90dvw;
    height: 80dvh;
    margin: 1em auto;
+   padding: 1em;
    background-image: url(ressources/theme_00.jpeg);
    border: .4em solid #f004;
 
@@ -129,7 +133,10 @@ nav{
   background-position: center; /* Centers the image */
   background-repeat: no-repeat; /* Prevents tiling */
 
-
+   display: flex;
+   flex-direction: column;
+   justify-content: start;
+   align-items: center;
 }
 
 
