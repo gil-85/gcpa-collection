@@ -1,7 +1,11 @@
 header.innerHTML= `
 <header>
-   <h1>GROS CPA COLLECT 💩</h1>
+${window.location.href.includes(`index`) 
+? `<h1>GROS CPA COLLECT 💩</h1>`
+: `<a href="../index.html"><h1>GROS CPA COLLECT 💩</h1></a>`}
 </header>`;
+
+
 
 header.appendChild(nav);
 
@@ -64,6 +68,7 @@ for (let i= 0; i< platformsPNG.length; i ++){
   
  </div>
  `;
+
 
 
 

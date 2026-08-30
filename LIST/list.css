@@ -22,18 +22,26 @@
 }
 
 .item{
-   width: 4em;
+   width: 16em;
    aspect-ratio: 1/1;
    background-color: #0008;
 
    flex-shrink: 0;
     justify-self: center;
 
-   font-size: 4rem;
+
    display: flex;
    flex-direction: column;
    justify-content: center;
    align-items: center;
+}
+
+.item> *{
+    font-size: 4rem;
+}
+
+.item> div{
+    transform: scale(4);
 }
 
 /*

@@ -1,10 +1,11 @@
 console.log(`main ;:`);
 
-const currentURL = window.location.href;
+const currentURL= window.location.href;
 const body= document.querySelector(`body`);
 const content= document.querySelector(`#content`);
 const header = document.createElement(`header`);
-const nav = document.createElement(`nav`);
+const nav= document.createElement(`nav`);
+const alphanumfilter= document.createElement(`div`);
 const contentBody= document.createElement(`div`);
 
 

@@ -24,6 +24,10 @@ header{
    border: solid #fff .1em;
 }
 
+a{
+   text-decoration: none;
+}
+
 h1{
    text-align: center;
    letter-spacing: .2em;
@@ -90,6 +94,7 @@ nav{
    
    border: solid #fff .1em;  
    transition: all .2s;
+   z-index: 1;
 }
 
 #link-platforms> div{  
@@ -139,4 +144,10 @@ nav{
    align-items: center;
 }
 
+#alphanumfilter{
+   color: #f00;
+}
 
+#alphanumfilter> a{
+   color: #f00;
+}
