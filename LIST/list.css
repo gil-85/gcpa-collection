@@ -63,4 +63,14 @@
 */
 
 
-    
+
+ #alphanumfilter{
+
+   text-align: center;
+   color: #fff;
+} 
+
+#alphanumfilter> a{
+   color: #f00;
+}
+

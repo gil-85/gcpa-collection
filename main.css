@@ -143,11 +143,3 @@ nav{
    justify-content: start;
    align-items: center;
 }
-
-#alphanumfilter{
-   color: #f00;
-}
-
-#alphanumfilter> a{
-   color: #f00;
-}

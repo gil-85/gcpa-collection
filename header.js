@@ -51,7 +51,7 @@ const pathStart= window.location.href.includes(`index`) ? ``: `../`
 
 for (let i= 0; i< platformsPNG.length; i ++){
   document.querySelector(`#link-platforms> div`).innerHTML+=`
-  <div><img src="${pathStart}ressources/consoles_icons/${platformsPNG[i]}.png" alt="console img"><a href="${pathStart}LIST/list.html?search=${platformsPNG[i]}">${platformsPNG[i].toUpperCase()}</a></div>
+  <div><img src="${pathStart}ressources/consoles_icons/${platformsPNG[i]}.png" alt="console img"><a href="${pathStart}LIST/list.html?search=${platformsPNG[i]}&&alphanumfilter=ALL">${platformsPNG[i].toUpperCase()}</a></div>
   `; 
 }
 
